@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T06:27:30.158Z",
+  "generatedAt": "2026-12-13T23:50:49.771Z",
   "sources": {
     "fed": {
       "title": "Reuniones de la Fed",
@@ -286,7 +286,7 @@
           "projections": true
         }
       ],
-      "fetchedAt": "2026-12-13T06:27:29.904Z"
+      "fetchedAt": "2026-12-13T23:50:49.449Z"
     },
     "cpi": {
       "title": "Inflación · CPI",
