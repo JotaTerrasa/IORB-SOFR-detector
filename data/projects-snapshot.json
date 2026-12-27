@@ -1,39 +1,70 @@
 {
-  "generatedAt": "2026-12-27T05:51:38.731Z",
+  "generatedAt": "2026-12-27T13:26:06.068Z",
   "sources": {
     "chains": {
       "value": [
         {
           "name": "Hyperliquid L1",
-          "tvl": 2338782333.7605424
+          "tvl": 2342372328.5985837
         },
         {
           "name": "Solana",
-          "tvl": 4075648028.642475
+          "tvl": 4105041603.632496
         }
       ],
-      "fetchedAt": "2026-12-27T05:51:32.643Z",
+      "fetchedAt": "2026-12-27T13:25:51.890Z",
       "url": "https://api.llama.fi/v2/chains"
     },
-    "stonk": {
-      "value": {
-        "name": "StonkFun",
-        "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-        "symbol": "STONK",
-        "tvl": null
-      },
-      "fetchedAt": "2026-12-27T05:51:32.643Z",
-      "url": "https://api.llama.fi/protocol/stonkfun"
+    "stonkPools": {
+      "value": [
+        {
+          "pair": "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49",
+          "dex": "raydium",
+          "quote": "SPYx",
+          "liquidity": 998229.84,
+          "volume24h": 45170.31
+        },
+        {
+          "pair": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+          "dex": "orca",
+          "quote": "SOL",
+          "liquidity": 965182.5,
+          "volume24h": 430453.88
+        },
+        {
+          "pair": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+          "dex": "meteora",
+          "quote": "SOL",
+          "liquidity": 394481.57,
+          "volume24h": 298955.32
+        },
+        {
+          "pair": "G4G5SzkbLFMhoSgHiQNeyJFt75sSDsL1rD8LVyT5xZbU",
+          "dex": "raydium",
+          "quote": "USDC",
+          "liquidity": 209159.22,
+          "volume24h": 36854.7
+        },
+        {
+          "pair": "DGYagm67qBNGiU9EiXBXp8wkpFL6Q8A9oDfdG3ajQKqK",
+          "dex": "orca",
+          "quote": "SPYx",
+          "liquidity": 94984.3,
+          "volume24h": 19389.81
+        }
+      ],
+      "fetchedAt": "2026-12-27T13:25:51.970Z",
+      "url": "https://api.dexscreener.com/token-pairs/v1/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
     },
     "volume": {
       "value": [
         {
           "slug": "pump.fun",
           "name": "pump.fun",
-          "total24h": 74348038,
-          "total7d": 469013188,
-          "total30d": 2379001150,
-          "change7d": -17.96,
+          "total24h": 82953073,
+          "total7d": 551966261,
+          "total30d": 2461954223,
+          "change7d": -3.45,
           "methodology": {
             "Volume": "Quote-asset side of every trade on pump.fun bonding curves: SOL, or the Custom Pair quote asset (USDC, tokenized stocks, WBTC, PUMP, other pump.fun coins, ...) since May 2026, priced by DefiLlama."
           },
@@ -42,10 +73,10 @@
         {
           "slug": "pumpswap",
           "name": "PumpSwap",
-          "total24h": 229470383,
-          "total7d": 893992732,
-          "total30d": 3991148962,
-          "change7d": 18.08,
+          "total24h": 196410322,
+          "total7d": 1090403054,
+          "total30d": 4187559284,
+          "change7d": 44.02,
           "methodology": {
             "UserFees": "Swap fees paid by users",
             "Fees": "Swap fees paid by users",
@@ -60,7 +91,7 @@
         {
           "slug": "aster-spot",
           "name": "Aster Spot",
-          "total24h": 4306440,
+          "total24h": 3495816,
           "total7d": 38874022,
           "total30d": 226220666,
           "change7d": 66.11,
@@ -77,59 +108,29 @@
         {
           "slug": "stonkfun",
           "name": "StonkFun",
-          "total24h": 483902,
-          "total7d": 4320459,
-          "total30d": 38054631,
-          "change7d": -11.24,
+          "total24h": 265182,
+          "total7d": 4585641,
+          "total30d": 38319813,
+          "change7d": -5.79,
           "methodology": {
             "Volume": "Quote-token value of every buy and sell on the Raydium LaunchLab bonding curves configured by StonkFun, denominated in each pool's quote token (SOL, ZEC, wBTC, xStocks, STONK, ...)."
           },
           "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/stonkfun.ts"
         }
       ],
-      "fetchedAt": "2026-12-27T05:51:32.764Z",
+      "fetchedAt": "2026-12-27T13:25:52.007Z",
       "url": "https://api.llama.fi/overview/dexs?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true"
     },
-    "stonkPools": {
-      "value": [
-        {
-          "pair": "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49",
-          "dex": "raydium",
-          "quote": "SPYx",
-          "liquidity": 986391.72,
-          "volume24h": 28372.99
-        },
-        {
-          "pair": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
-          "dex": "orca",
-          "quote": "SOL",
-          "liquidity": 942991.5,
-          "volume24h": 294583.07
-        },
-        {
-          "pair": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
-          "dex": "meteora",
-          "quote": "SOL",
-          "liquidity": 385325.44,
-          "volume24h": 295503.43
-        },
-        {
-          "pair": "G4G5SzkbLFMhoSgHiQNeyJFt75sSDsL1rD8LVyT5xZbU",
-          "dex": "raydium",
-          "quote": "USDC",
-          "liquidity": 205679.38,
-          "volume24h": 34593.97
-        },
-        {
-          "pair": "DGYagm67qBNGiU9EiXBXp8wkpFL6Q8A9oDfdG3ajQKqK",
-          "dex": "orca",
-          "quote": "SPYx",
-          "liquidity": 93000.92,
-          "volume24h": 17614.47
-        }
-      ],
-      "fetchedAt": "2026-12-27T05:51:32.767Z",
-      "url": "https://api.dexscreener.com/token-pairs/v1/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+    "stonkMarket": {
+      "value": {
+        "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "price": 0.06292789386896037,
+        "marketCap": 47172642.83865507,
+        "supply": 749630091.4962499,
+        "generatedAt": "2026-12-27T13:25:51.993Z"
+      },
+      "fetchedAt": "2026-12-27T13:25:52.011Z",
+      "url": "https://stonkfun.xyz/api/v2/revenue/platform-token"
     },
     "revenue": {
       "value": [
@@ -170,10 +171,10 @@
         {
           "slug": "stonkfun",
           "name": "StonkFun",
-          "total24h": 21122,
-          "total7d": 259093,
-          "total30d": 1514004,
-          "change7d": 0.81,
+          "total24h": 18476,
+          "total7d": 277569,
+          "total30d": 1532480,
+          "change7d": 8,
           "methodology": {
             "Fees": "Trading fees StonkFun collects, measured when it claims them: the 1% platform fee on its Raydium LaunchLab bonding curves (every platform config whose fees it claims), the creator fee on the Raydium CPMM pools those launches graduate into, and the quote side of fees harvested from the permanently locked liquidity behind pre-LaunchLab launches. Raydium's own fee shares are excluded. Each token is valued with Dune trade prices at the hour it was received, ignoring trades priced more than 10x away from that day's median.",
             "UserFees": "Same as fees.",
@@ -185,19 +186,623 @@
           "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/stonkfun.ts"
         }
       ],
-      "fetchedAt": "2026-12-27T05:51:32.872Z",
+      "fetchedAt": "2026-12-27T13:25:52.082Z",
       "url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyRevenue"
     },
-    "stonkMarket": {
+    "stonk": {
       "value": {
-        "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-        "price": 0.061275893698044405,
-        "marketCap": 45936827.519390464,
-        "supply": 749672093.6582034,
-        "generatedAt": "2026-12-27T05:51:32.750Z"
+        "name": "StonkFun",
+        "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "symbol": "STONK",
+        "tvl": null
       },
-      "fetchedAt": "2026-12-27T05:51:32.873Z",
-      "url": "https://stonkfun.xyz/api/v2/revenue/platform-token"
+      "fetchedAt": "2026-12-27T13:25:52.199Z",
+      "url": "https://api.llama.fi/protocol/stonkfun"
+    },
+    "stonkDaily": {
+      "value": {
+        "generatedAt": "2026-12-27T13:25:52.382Z",
+        "rows": [
+          {
+            "date": "2026-09-29",
+            "revenue": 1163258.1134927836,
+            "buybacks": 703179.1086068882,
+            "burned": 2750251.7055975697
+          },
+          {
+            "date": "2026-09-30",
+            "revenue": 980100.9100272554,
+            "buybacks": 587211.0490203728,
+            "burned": 2296870.729086001
+          },
+          {
+            "date": "2026-10-01",
+            "revenue": 893225.9450488299,
+            "buybacks": 535244.2978268855,
+            "burned": 2300343.7480050907
+          },
+          {
+            "date": "2026-10-02",
+            "revenue": 694664.3452360783,
+            "buybacks": 417358.9373313382,
+            "burned": 1802915.1738908999
+          },
+          {
+            "date": "2026-10-03",
+            "revenue": 365714.25608075055,
+            "buybacks": 219316.29044209357,
+            "burned": 1031215.8596739748
+          },
+          {
+            "date": "2026-10-04",
+            "revenue": 590268.3639079494,
+            "buybacks": 353601.3863127669,
+            "burned": 1789958.4782952825
+          },
+          {
+            "date": "2026-10-05",
+            "revenue": 456429.2586257869,
+            "buybacks": 274231.772427926,
+            "burned": 1394890.7163385549
+          },
+          {
+            "date": "2026-10-06",
+            "revenue": 461540.0848772761,
+            "buybacks": 277190.3699028518,
+            "burned": 1426112.9236976835
+          },
+          {
+            "date": "2026-10-07",
+            "revenue": 256261.15612351068,
+            "buybacks": 153269.0212287896,
+            "burned": 840562.1428037481
+          },
+          {
+            "date": "2026-10-08",
+            "revenue": 293814.2844186973,
+            "buybacks": 176523.33452611614,
+            "burned": 1178160.1731506377
+          },
+          {
+            "date": "2026-10-09",
+            "revenue": 179603.34674026154,
+            "buybacks": 107830.0824108549,
+            "burned": 769197.2708479309
+          },
+          {
+            "date": "2026-10-10",
+            "revenue": 140598.82712688475,
+            "buybacks": 84189.51825220152,
+            "burned": 629547.420880536
+          },
+          {
+            "date": "2026-10-11",
+            "revenue": 146679.72038764495,
+            "buybacks": 88161.80863211525,
+            "burned": 638140.8859142421
+          },
+          {
+            "date": "2026-10-12",
+            "revenue": 219501.21022764826,
+            "buybacks": 130099.63768343849,
+            "burned": 893851.8267891409
+          },
+          {
+            "date": "2026-10-13",
+            "revenue": 120996.57680035962,
+            "buybacks": 73457.94124755531,
+            "burned": 611784.5710406045
+          },
+          {
+            "date": "2026-10-14",
+            "revenue": 82489.12533439201,
+            "buybacks": 49624.61798620226,
+            "burned": 431222.33963149716
+          },
+          {
+            "date": "2026-10-15",
+            "revenue": 159089.67741489818,
+            "buybacks": 94628.93661514307,
+            "burned": 876728.8199082755
+          },
+          {
+            "date": "2026-10-16",
+            "revenue": 187848.30191389195,
+            "buybacks": 113106.1711360808,
+            "burned": 1002628.5526956237
+          },
+          {
+            "date": "2026-10-17",
+            "revenue": 107650.50269367128,
+            "buybacks": 64379.48552644169,
+            "burned": 601925.223234919
+          },
+          {
+            "date": "2026-10-18",
+            "revenue": 85850.28361551515,
+            "buybacks": 51650.3941788135,
+            "burned": 569037.5742282058
+          },
+          {
+            "date": "2026-10-19",
+            "revenue": 175901.85307179345,
+            "buybacks": 105264.72792805753,
+            "burned": 982378.0866899916
+          },
+          {
+            "date": "2026-10-20",
+            "revenue": 164124.029710423,
+            "buybacks": 97974.16928145976,
+            "burned": 832665.4796594818
+          },
+          {
+            "date": "2026-10-21",
+            "revenue": 133731.81249652893,
+            "buybacks": 78566.51869957763,
+            "burned": 619412.6114904841
+          },
+          {
+            "date": "2026-10-22",
+            "revenue": 137928.45828404036,
+            "buybacks": 84886.83536122336,
+            "burned": 893071.5646987052
+          },
+          {
+            "date": "2026-10-23",
+            "revenue": 160292.8613500574,
+            "buybacks": 96171.26439989643,
+            "burned": 836930.4178140658
+          },
+          {
+            "date": "2026-10-24",
+            "revenue": 47056.14551447218,
+            "buybacks": 27591.726360649576,
+            "burned": 319176.52799211
+          },
+          {
+            "date": "2026-10-25",
+            "revenue": 115004.82244003759,
+            "buybacks": 69449.05258062467,
+            "burned": 972346.5011083694
+          },
+          {
+            "date": "2026-10-26",
+            "revenue": 102603.87728406361,
+            "buybacks": 61169.66135023831,
+            "burned": 692680.064556536
+          },
+          {
+            "date": "2026-10-27",
+            "revenue": 157505.20753387574,
+            "buybacks": 94219.75147979536,
+            "burned": 877335.6362840529
+          },
+          {
+            "date": "2026-10-28",
+            "revenue": 120782.2510351887,
+            "buybacks": 69890.25407593435,
+            "burned": 641225.221572638
+          },
+          {
+            "date": "2026-10-29",
+            "revenue": 166455.59871906825,
+            "buybacks": 103261.48159241001,
+            "burned": 777221.1068720759
+          },
+          {
+            "date": "2026-10-30",
+            "revenue": 76219.4695607663,
+            "buybacks": 45993.489329182565,
+            "burned": 387105.0870728938
+          },
+          {
+            "date": "2026-10-31",
+            "revenue": 35659.8557357707,
+            "buybacks": 21228.808260340178,
+            "burned": 185336.92629297305
+          },
+          {
+            "date": "2026-11-01",
+            "revenue": 40802.31492371729,
+            "buybacks": 24514.518445241243,
+            "burned": 212394.72715626197
+          },
+          {
+            "date": "2026-11-02",
+            "revenue": 43525.89818612715,
+            "buybacks": 26000.57636461551,
+            "burned": 344216.6778241501
+          },
+          {
+            "date": "2026-11-03",
+            "revenue": 80306.2810947009,
+            "buybacks": 47911.43810786739,
+            "burned": 803294.985248749
+          },
+          {
+            "date": "2026-11-04",
+            "revenue": 50043.874084150986,
+            "buybacks": 30403.48704297057,
+            "burned": 361895.03106274403
+          },
+          {
+            "date": "2026-11-05",
+            "revenue": 44141.687296618635,
+            "buybacks": 25940.668652408225,
+            "burned": 283183.797671119
+          },
+          {
+            "date": "2026-11-06",
+            "revenue": 61751.61708023784,
+            "buybacks": 37211.01915624461,
+            "burned": 390872.66088148206
+          },
+          {
+            "date": "2026-11-07",
+            "revenue": 28470.029619252222,
+            "buybacks": 17284.952900723703,
+            "burned": 275574.1075504939
+          },
+          {
+            "date": "2026-11-08",
+            "revenue": 24335.33390685641,
+            "buybacks": 14522.35543309883,
+            "burned": 344454.9901236531
+          },
+          {
+            "date": "2026-11-09",
+            "revenue": 30241.331408311984,
+            "buybacks": 17944.209716744215,
+            "burned": 425495.5733401141
+          },
+          {
+            "date": "2026-11-10",
+            "revenue": 35147.07953145878,
+            "buybacks": 21215.90536120638,
+            "burned": 501823.1719841468
+          },
+          {
+            "date": "2026-11-11",
+            "revenue": 44574.840397362816,
+            "buybacks": 26558.66073596466,
+            "burned": 606300.3016849158
+          },
+          {
+            "date": "2026-11-12",
+            "revenue": 33712.72552059339,
+            "buybacks": 20284.930790207905,
+            "burned": 520611.5882403918
+          },
+          {
+            "date": "2026-11-13",
+            "revenue": 36544.890878504746,
+            "buybacks": 22053.136988923954,
+            "burned": 532131.0611058519
+          },
+          {
+            "date": "2026-11-14",
+            "revenue": 25456.075414694275,
+            "buybacks": 15240.402064452177,
+            "burned": 395757.77094295307
+          },
+          {
+            "date": "2026-11-15",
+            "revenue": 25887.727937179672,
+            "buybacks": 15549.11308332585,
+            "burned": 388825.3357049779
+          },
+          {
+            "date": "2026-11-16",
+            "revenue": 37653.07383850961,
+            "buybacks": 22529.81562322937,
+            "burned": 560954.341268634
+          },
+          {
+            "date": "2026-11-17",
+            "revenue": 45340.6313676072,
+            "buybacks": 27225.639866198773,
+            "burned": 663063.2656369878
+          },
+          {
+            "date": "2026-11-18",
+            "revenue": 41656.14760981156,
+            "buybacks": 25045.534704053178,
+            "burned": 617112.640520643
+          },
+          {
+            "date": "2026-11-19",
+            "revenue": 27978.075404721745,
+            "buybacks": 16747.48057877749,
+            "burned": 445540.723148302
+          },
+          {
+            "date": "2026-11-20",
+            "revenue": 20401.064251746968,
+            "buybacks": 12014.621837182367,
+            "burned": 387722.5195470309
+          },
+          {
+            "date": "2026-11-21",
+            "revenue": 24622.91257021633,
+            "buybacks": 15046.439417036758,
+            "burned": 470067.79264015704
+          },
+          {
+            "date": "2026-11-22",
+            "revenue": 20835.02712597129,
+            "buybacks": 12476.649445333913,
+            "burned": 382094.539024571
+          },
+          {
+            "date": "2026-11-23",
+            "revenue": 22747.67033313781,
+            "buybacks": 13758.108545881445,
+            "burned": 391669.5854473031
+          },
+          {
+            "date": "2026-11-24",
+            "revenue": 10997.106516235774,
+            "buybacks": 6430.673333002531,
+            "burned": 209331.85748644502
+          },
+          {
+            "date": "2026-11-25",
+            "revenue": 27351.16026661538,
+            "buybacks": 16293.374562020577,
+            "burned": 559060.7657300831
+          },
+          {
+            "date": "2026-11-26",
+            "revenue": 15074.389696099981,
+            "buybacks": 9186.84255912174,
+            "burned": 307165.690699012
+          },
+          {
+            "date": "2026-11-27",
+            "revenue": 16387.126704189315,
+            "buybacks": 9718.817908916255,
+            "burned": 309799.562827694
+          },
+          {
+            "date": "2026-11-28",
+            "revenue": 10568.719330486376,
+            "buybacks": 6355.399731239553,
+            "burned": 214974.31232890295
+          },
+          {
+            "date": "2026-11-29",
+            "revenue": 15099.386555131883,
+            "buybacks": 8976.78370779997,
+            "burned": 303425.0138161609
+          },
+          {
+            "date": "2026-11-30",
+            "revenue": 20193.634621931356,
+            "buybacks": 12351.167482497667,
+            "burned": 515442.47867998504
+          },
+          {
+            "date": "2026-12-01",
+            "revenue": 92221.44104250011,
+            "buybacks": 51653.72627749248,
+            "burned": 2053390.5916826539
+          },
+          {
+            "date": "2026-12-02",
+            "revenue": 115451.79197083075,
+            "buybacks": 72458.93931601816,
+            "burned": 1747674.6931319702
+          },
+          {
+            "date": "2026-12-03",
+            "revenue": 196197.0526645901,
+            "buybacks": 117870.74690344124,
+            "burned": 2251390.8109662775
+          },
+          {
+            "date": "2026-12-04",
+            "revenue": 71936.58710260711,
+            "buybacks": 43169.09672298721,
+            "burned": 1016038.2832095041
+          },
+          {
+            "date": "2026-12-05",
+            "revenue": 39464.20920851845,
+            "buybacks": 23816.645942518724,
+            "burned": 589686.2922647372
+          },
+          {
+            "date": "2026-12-06",
+            "revenue": 31880.27506407093,
+            "buybacks": 19102.958515591974,
+            "burned": 408064.92093409185
+          },
+          {
+            "date": "2026-12-07",
+            "revenue": 37044.419948587885,
+            "buybacks": 22263.342005130457,
+            "burned": 489730.53953185695
+          },
+          {
+            "date": "2026-12-08",
+            "revenue": 42599.17710929475,
+            "buybacks": 25467.476027204564,
+            "burned": 634532.984273206
+          },
+          {
+            "date": "2026-12-09",
+            "revenue": 24989.855515788666,
+            "buybacks": 14973.723344024384,
+            "burned": 293490.53851543705
+          },
+          {
+            "date": "2026-12-10",
+            "revenue": 39132.02201437048,
+            "buybacks": 23422.21253512422,
+            "burned": 464253.61874754593
+          },
+          {
+            "date": "2026-12-11",
+            "revenue": 33477.43081749749,
+            "buybacks": 19274.88287878944,
+            "burned": 428827.09524797293
+          },
+          {
+            "date": "2026-12-12",
+            "revenue": 40799.60968848597,
+            "buybacks": 25397.261555721172,
+            "burned": 488515.1899153989
+          },
+          {
+            "date": "2026-12-13",
+            "revenue": 38121.523419607096,
+            "buybacks": 22866.585502471768,
+            "burned": 427037.16626755905
+          },
+          {
+            "date": "2026-12-14",
+            "revenue": 38348.54689535742,
+            "buybacks": 22778.86681774794,
+            "burned": 434983.1930301179
+          },
+          {
+            "date": "2026-12-15",
+            "revenue": 62440.18700526863,
+            "buybacks": 36861.770636886344,
+            "burned": 693847.1997523638
+          },
+          {
+            "date": "2026-12-16",
+            "revenue": 40077.624061105555,
+            "buybacks": 24367.121625960248,
+            "burned": 498565.9461974072
+          },
+          {
+            "date": "2026-12-17",
+            "revenue": 44859.596156296895,
+            "buybacks": 27221.657678181407,
+            "burned": 491411.988000544
+          },
+          {
+            "date": "2026-12-18",
+            "revenue": 29407.90560307671,
+            "buybacks": 17614.57935737505,
+            "burned": 311651.2926516862
+          },
+          {
+            "date": "2026-12-19",
+            "revenue": 37748.433241978666,
+            "buybacks": 22710.066644897255,
+            "burned": 396059.921829422
+          },
+          {
+            "date": "2026-12-20",
+            "revenue": 32658.210763001185,
+            "buybacks": 19753.495690967455,
+            "burned": 331747.05508635705
+          },
+          {
+            "date": "2026-12-21",
+            "revenue": 31492.36477343159,
+            "buybacks": 18957.667517932707,
+            "burned": 348403.0565823831
+          },
+          {
+            "date": "2026-12-22",
+            "revenue": 128524.00105537704,
+            "buybacks": 76650.52484520315,
+            "burned": 1342736.7950381108
+          },
+          {
+            "date": "2026-12-23",
+            "revenue": 79545.91248092483,
+            "buybacks": 47964.329639247386,
+            "burned": 811705.1569814199
+          },
+          {
+            "date": "2026-12-24",
+            "revenue": 81204.02514495455,
+            "buybacks": 49018.47873185024,
+            "burned": 779774.2881117287
+          },
+          {
+            "date": "2026-12-25",
+            "revenue": 25378.204520310523,
+            "buybacks": 15286.350581443941,
+            "burned": 256848.94663165594
+          },
+          {
+            "date": "2026-12-26",
+            "revenue": 23580.12576086533,
+            "buybacks": 14072.544227383183,
+            "burned": 231281.36426768417
+          },
+          {
+            "date": "2026-12-27",
+            "revenue": 9942.456181090354,
+            "buybacks": 5956.784260607128,
+            "burned": 101672.09980184195
+          }
+        ]
+      },
+      "fetchedAt": "2026-12-27T13:25:52.403Z",
+      "url": "https://stonkfun.xyz/api/v2/revenue/daily?limit=90"
+    },
+    "stablecoins": {
+      "value": [
+        {
+          "name": "Hyperliquid L1",
+          "usd": 5651719673.195844
+        },
+        {
+          "name": "Solana",
+          "usd": 12262699816.761179
+        }
+      ],
+      "fetchedAt": "2026-12-27T13:25:52.445Z",
+      "url": "https://stablecoins.llama.fi/stablecoinchains"
+    },
+    "prices": {
+      "value": {
+        "STONK": {
+          "price": 0.06288894387234657,
+          "timestamp": 1798377770,
+          "confidence": 0.99,
+          "id": "solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+        },
+        "USDT": {
+          "price": 0.9992,
+          "timestamp": 1798377948,
+          "confidence": 0.999,
+          "id": "coingecko:tether"
+        },
+        "SOL": {
+          "price": 60.5127632,
+          "timestamp": 1798377948,
+          "confidence": 0.999,
+          "id": "coingecko:solana"
+        },
+        "ASTER": {
+          "price": 0.397489716,
+          "timestamp": 1798377948,
+          "confidence": 0.999,
+          "id": "bsc:0x000ae314e2a2172a039b26378814c252734f556a"
+        },
+        "PUMP": {
+          "price": 0.0031545375400000002,
+          "timestamp": 1798377948,
+          "confidence": 0.999,
+          "id": "solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+        },
+        "PURR": {
+          "price": 0.07474231874013099,
+          "timestamp": 1798377786,
+          "confidence": 0.99,
+          "id": "coingecko:purr-2"
+        }
+      },
+      "fetchedAt": "2026-12-27T13:25:52.545Z",
+      "url": "https://coins.llama.fi/prices/current/solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx,coingecko:tether,coingecko:solana,bsc:0x000ae314e2a2172a039b26378814c252734f556a,solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn,coingecko:purr-2"
     },
     "fees": {
       "value": [
@@ -238,7 +843,7 @@
         {
           "slug": "aster-perps",
           "name": "Aster Perps",
-          "total24h": 84443,
+          "total24h": 72193,
           "total7d": 1074320,
           "total30d": 5354631,
           "change7d": -5.62,
@@ -272,10 +877,10 @@
         {
           "slug": "stonkfun",
           "name": "StonkFun",
-          "total24h": 25365,
-          "total7d": 300660,
-          "total30d": 1686854,
-          "change7d": 4.15,
+          "total24h": 21260,
+          "total7d": 321920,
+          "total30d": 1708114,
+          "change7d": 11.51,
           "methodology": {
             "Fees": "Trading fees StonkFun collects, measured when it claims them: the 1% platform fee on its Raydium LaunchLab bonding curves (every platform config whose fees it claims), the creator fee on the Raydium CPMM pools those launches graduate into, and the quote side of fees harvested from the permanently locked liquidity behind pre-LaunchLab launches. Raydium's own fee shares are excluded. Each token is valued with Dune trade prices at the hour it was received, ignoring trades priced more than 10x away from that day's median.",
             "UserFees": "Same as fees.",
@@ -287,613 +892,8 @@
           "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/stonkfun.ts"
         }
       ],
-      "fetchedAt": "2026-12-27T05:51:32.926Z",
+      "fetchedAt": "2026-12-27T13:25:55.214Z",
       "url": "https://api.llama.fi/overview/fees?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true"
-    },
-    "stonkDaily": {
-      "value": {
-        "generatedAt": "2026-12-27T05:51:32.932Z",
-        "rows": [
-          {
-            "date": "2026-09-29",
-            "revenue": 1163258.1134927825,
-            "buybacks": 703179.1086068882,
-            "burned": 2750251.70559757
-          },
-          {
-            "date": "2026-09-30",
-            "revenue": 980100.910027255,
-            "buybacks": 587211.0490203726,
-            "burned": 2296870.7290860005
-          },
-          {
-            "date": "2026-10-01",
-            "revenue": 893225.9450488297,
-            "buybacks": 535244.2978268862,
-            "burned": 2300343.7480050907
-          },
-          {
-            "date": "2026-10-02",
-            "revenue": 694664.3452360773,
-            "buybacks": 417358.9373313382,
-            "burned": 1802915.1738908999
-          },
-          {
-            "date": "2026-10-03",
-            "revenue": 365714.2560807504,
-            "buybacks": 219316.29044209357,
-            "burned": 1031215.8596739748
-          },
-          {
-            "date": "2026-10-04",
-            "revenue": 590268.3639079491,
-            "buybacks": 353601.38631276693,
-            "burned": 1789958.4782952825
-          },
-          {
-            "date": "2026-10-05",
-            "revenue": 456429.2586257867,
-            "buybacks": 274231.77242792584,
-            "burned": 1394890.7163385549
-          },
-          {
-            "date": "2026-10-06",
-            "revenue": 461540.0848772763,
-            "buybacks": 277190.3699028519,
-            "burned": 1426112.9236976837
-          },
-          {
-            "date": "2026-10-07",
-            "revenue": 256261.15612351056,
-            "buybacks": 153269.0212287895,
-            "burned": 840562.142803748
-          },
-          {
-            "date": "2026-10-08",
-            "revenue": 293814.2844186973,
-            "buybacks": 176523.33452611612,
-            "burned": 1178160.1731506377
-          },
-          {
-            "date": "2026-10-09",
-            "revenue": 179603.34674026162,
-            "buybacks": 107830.0824108549,
-            "burned": 769197.270847931
-          },
-          {
-            "date": "2026-10-10",
-            "revenue": 140598.8271268847,
-            "buybacks": 84189.5182522015,
-            "burned": 629547.420880536
-          },
-          {
-            "date": "2026-10-11",
-            "revenue": 146679.720387645,
-            "buybacks": 88161.80863211522,
-            "burned": 638140.8859142421
-          },
-          {
-            "date": "2026-10-12",
-            "revenue": 219501.2102276482,
-            "buybacks": 130099.63768343853,
-            "burned": 893851.8267891409
-          },
-          {
-            "date": "2026-10-13",
-            "revenue": 120996.5768003596,
-            "buybacks": 73457.94124755537,
-            "burned": 611784.5710406045
-          },
-          {
-            "date": "2026-10-14",
-            "revenue": 82489.12533439204,
-            "buybacks": 49624.617986202255,
-            "burned": 431222.3396314971
-          },
-          {
-            "date": "2026-10-15",
-            "revenue": 159089.67741489812,
-            "buybacks": 94628.93661514312,
-            "burned": 876728.8199082755
-          },
-          {
-            "date": "2026-10-16",
-            "revenue": 187848.301913892,
-            "buybacks": 113106.17113608078,
-            "burned": 1002628.5526956237
-          },
-          {
-            "date": "2026-10-17",
-            "revenue": 107650.50269367135,
-            "buybacks": 64379.485526441684,
-            "burned": 601925.223234919
-          },
-          {
-            "date": "2026-10-18",
-            "revenue": 85850.28361551512,
-            "buybacks": 51650.394178813454,
-            "burned": 569037.5742282057
-          },
-          {
-            "date": "2026-10-19",
-            "revenue": 175901.85307179348,
-            "buybacks": 105264.72792805749,
-            "burned": 982378.0866899916
-          },
-          {
-            "date": "2026-10-20",
-            "revenue": 164124.02971042297,
-            "buybacks": 97974.16928145972,
-            "burned": 832665.4796594818
-          },
-          {
-            "date": "2026-10-21",
-            "revenue": 133731.81249652908,
-            "buybacks": 78566.51869957762,
-            "burned": 619412.6114904841
-          },
-          {
-            "date": "2026-10-22",
-            "revenue": 137928.45828404045,
-            "buybacks": 84886.83536122338,
-            "burned": 893071.5646987052
-          },
-          {
-            "date": "2026-10-23",
-            "revenue": 160292.8613500573,
-            "buybacks": 96171.26439989638,
-            "burned": 836930.4178140659
-          },
-          {
-            "date": "2026-10-24",
-            "revenue": 47056.14551447219,
-            "buybacks": 27591.726360649576,
-            "burned": 319176.52799211
-          },
-          {
-            "date": "2026-10-25",
-            "revenue": 115004.82244003749,
-            "buybacks": 69449.0525806247,
-            "burned": 972346.5011083694
-          },
-          {
-            "date": "2026-10-26",
-            "revenue": 102603.87728406355,
-            "buybacks": 61169.6613502383,
-            "burned": 692680.064556536
-          },
-          {
-            "date": "2026-10-27",
-            "revenue": 157505.20753387586,
-            "buybacks": 94219.75147979533,
-            "burned": 877335.6362840529
-          },
-          {
-            "date": "2026-10-28",
-            "revenue": 120782.25103518853,
-            "buybacks": 69890.25407593435,
-            "burned": 641225.221572638
-          },
-          {
-            "date": "2026-10-29",
-            "revenue": 166455.59871906837,
-            "buybacks": 103261.48159241005,
-            "burned": 777221.1068720759
-          },
-          {
-            "date": "2026-10-30",
-            "revenue": 76219.46956076635,
-            "buybacks": 45993.48932918256,
-            "burned": 387105.08707289386
-          },
-          {
-            "date": "2026-10-31",
-            "revenue": 35659.85573577069,
-            "buybacks": 21228.80826034018,
-            "burned": 185336.926292973
-          },
-          {
-            "date": "2026-11-01",
-            "revenue": 40802.31492371731,
-            "buybacks": 24514.518445241236,
-            "burned": 212394.72715626197
-          },
-          {
-            "date": "2026-11-02",
-            "revenue": 43525.89818612716,
-            "buybacks": 26000.576364615503,
-            "burned": 344216.6778241501
-          },
-          {
-            "date": "2026-11-03",
-            "revenue": 80306.28109470097,
-            "buybacks": 47911.43810786739,
-            "burned": 803294.9852487494
-          },
-          {
-            "date": "2026-11-04",
-            "revenue": 50043.874084151015,
-            "buybacks": 30403.487042970577,
-            "burned": 361895.031062744
-          },
-          {
-            "date": "2026-11-05",
-            "revenue": 44141.68729661863,
-            "buybacks": 25940.66865240822,
-            "burned": 283183.797671119
-          },
-          {
-            "date": "2026-11-06",
-            "revenue": 61751.61708023784,
-            "buybacks": 37211.01915624461,
-            "burned": 390872.66088148206
-          },
-          {
-            "date": "2026-11-07",
-            "revenue": 28470.02961925222,
-            "buybacks": 17284.9529007237,
-            "burned": 275574.1075504939
-          },
-          {
-            "date": "2026-11-08",
-            "revenue": 24335.333906856395,
-            "buybacks": 14522.355433098825,
-            "burned": 344454.9901236531
-          },
-          {
-            "date": "2026-11-09",
-            "revenue": 30241.331408311966,
-            "buybacks": 17944.209716744215,
-            "burned": 425495.5733401141
-          },
-          {
-            "date": "2026-11-10",
-            "revenue": 35147.07953145876,
-            "buybacks": 21215.90536120638,
-            "burned": 501823.1719841469
-          },
-          {
-            "date": "2026-11-11",
-            "revenue": 44574.840397362816,
-            "buybacks": 26558.660735964673,
-            "burned": 606300.3016849158
-          },
-          {
-            "date": "2026-11-12",
-            "revenue": 33712.72552059341,
-            "buybacks": 20284.930790207905,
-            "burned": 520611.5882403918
-          },
-          {
-            "date": "2026-11-13",
-            "revenue": 36544.890878504746,
-            "buybacks": 22053.13698892395,
-            "burned": 532131.0611058519
-          },
-          {
-            "date": "2026-11-14",
-            "revenue": 25456.07541469429,
-            "buybacks": 15240.402064452173,
-            "burned": 395757.77094295307
-          },
-          {
-            "date": "2026-11-15",
-            "revenue": 25887.727937179665,
-            "buybacks": 15549.11308332585,
-            "burned": 388825.33570497786
-          },
-          {
-            "date": "2026-11-16",
-            "revenue": 37653.07383850962,
-            "buybacks": 22529.81562322937,
-            "burned": 560954.341268634
-          },
-          {
-            "date": "2026-11-17",
-            "revenue": 45340.63136760721,
-            "buybacks": 27225.639866198777,
-            "burned": 663063.2656369878
-          },
-          {
-            "date": "2026-11-18",
-            "revenue": 41656.14760981153,
-            "buybacks": 25045.534704053178,
-            "burned": 617112.640520643
-          },
-          {
-            "date": "2026-11-19",
-            "revenue": 27978.07540472175,
-            "buybacks": 16747.48057877749,
-            "burned": 445540.723148302
-          },
-          {
-            "date": "2026-11-20",
-            "revenue": 20401.064251746968,
-            "buybacks": 12014.621837182367,
-            "burned": 387722.51954703097
-          },
-          {
-            "date": "2026-11-21",
-            "revenue": 24622.912570216322,
-            "buybacks": 15046.439417036758,
-            "burned": 470067.79264015704
-          },
-          {
-            "date": "2026-11-22",
-            "revenue": 20835.027125971304,
-            "buybacks": 12476.649445333913,
-            "burned": 382094.5390245711
-          },
-          {
-            "date": "2026-11-23",
-            "revenue": 22747.67033313781,
-            "buybacks": 13758.108545881445,
-            "burned": 391669.5854473031
-          },
-          {
-            "date": "2026-11-24",
-            "revenue": 10997.106516235774,
-            "buybacks": 6430.673333002531,
-            "burned": 209331.85748644502
-          },
-          {
-            "date": "2026-11-25",
-            "revenue": 27351.16026661537,
-            "buybacks": 16293.37456202058,
-            "burned": 559060.7657300831
-          },
-          {
-            "date": "2026-11-26",
-            "revenue": 15074.389696099977,
-            "buybacks": 9186.84255912174,
-            "burned": 307165.690699012
-          },
-          {
-            "date": "2026-11-27",
-            "revenue": 16387.126704189304,
-            "buybacks": 9718.817908916259,
-            "burned": 309799.562827694
-          },
-          {
-            "date": "2026-11-28",
-            "revenue": 10568.719330486374,
-            "buybacks": 6355.399731239553,
-            "burned": 214974.31232890295
-          },
-          {
-            "date": "2026-11-29",
-            "revenue": 15099.386555131887,
-            "buybacks": 8976.783707799968,
-            "burned": 303425.0138161609
-          },
-          {
-            "date": "2026-11-30",
-            "revenue": 20193.634621931356,
-            "buybacks": 12351.167482497665,
-            "burned": 515442.47867998504
-          },
-          {
-            "date": "2026-12-01",
-            "revenue": 92221.44104250008,
-            "buybacks": 51653.72627749248,
-            "burned": 2053390.5916826539
-          },
-          {
-            "date": "2026-12-02",
-            "revenue": 115451.79197083059,
-            "buybacks": 72458.93931601818,
-            "burned": 1747674.6931319702
-          },
-          {
-            "date": "2026-12-03",
-            "revenue": 196197.05266459,
-            "buybacks": 117870.7469034412,
-            "burned": 2251390.8109662775
-          },
-          {
-            "date": "2026-12-04",
-            "revenue": 71936.58710260715,
-            "buybacks": 43169.09672298715,
-            "burned": 1016038.2832095041
-          },
-          {
-            "date": "2026-12-05",
-            "revenue": 39464.209208518434,
-            "buybacks": 23816.645942518728,
-            "burned": 589686.2922647372
-          },
-          {
-            "date": "2026-12-06",
-            "revenue": 31880.27506407093,
-            "buybacks": 19102.958515591974,
-            "burned": 408064.9209340918
-          },
-          {
-            "date": "2026-12-07",
-            "revenue": 37044.419948587885,
-            "buybacks": 22263.342005130457,
-            "burned": 489730.53953185695
-          },
-          {
-            "date": "2026-12-08",
-            "revenue": 42599.177109294775,
-            "buybacks": 25467.476027204568,
-            "burned": 634532.9842732057
-          },
-          {
-            "date": "2026-12-09",
-            "revenue": 24989.85551578866,
-            "buybacks": 14973.723344024385,
-            "burned": 293490.53851543705
-          },
-          {
-            "date": "2026-12-10",
-            "revenue": 39132.02201437047,
-            "buybacks": 23422.21253512421,
-            "burned": 464253.61874754593
-          },
-          {
-            "date": "2026-12-11",
-            "revenue": 33477.43081749747,
-            "buybacks": 19274.882878789427,
-            "burned": 428827.095247973
-          },
-          {
-            "date": "2026-12-12",
-            "revenue": 40799.60968848599,
-            "buybacks": 25397.26155572117,
-            "burned": 488515.1899153991
-          },
-          {
-            "date": "2026-12-13",
-            "revenue": 38121.523419607096,
-            "buybacks": 22866.585502471764,
-            "burned": 427037.16626755905
-          },
-          {
-            "date": "2026-12-14",
-            "revenue": 38348.54689535741,
-            "buybacks": 22778.86681774795,
-            "burned": 434983.1930301179
-          },
-          {
-            "date": "2026-12-15",
-            "revenue": 62440.187005268635,
-            "buybacks": 36861.770636886344,
-            "burned": 693847.1997523638
-          },
-          {
-            "date": "2026-12-16",
-            "revenue": 40077.624061105555,
-            "buybacks": 24367.12162596025,
-            "burned": 498565.9461974072
-          },
-          {
-            "date": "2026-12-17",
-            "revenue": 44859.59615629691,
-            "buybacks": 27221.65767818143,
-            "burned": 491411.988000544
-          },
-          {
-            "date": "2026-12-18",
-            "revenue": 29407.905603076702,
-            "buybacks": 17614.57935737505,
-            "burned": 311651.29265168606
-          },
-          {
-            "date": "2026-12-19",
-            "revenue": 37748.43324197869,
-            "buybacks": 22710.06664489725,
-            "burned": 396059.92182942206
-          },
-          {
-            "date": "2026-12-20",
-            "revenue": 32658.21076300117,
-            "buybacks": 19753.49569096746,
-            "burned": 331747.05508635705
-          },
-          {
-            "date": "2026-12-21",
-            "revenue": 31492.364773431567,
-            "buybacks": 18957.667517932714,
-            "burned": 348403.0565823831
-          },
-          {
-            "date": "2026-12-22",
-            "revenue": 128524.00105537723,
-            "buybacks": 76650.52484520315,
-            "burned": 1342736.7950381108
-          },
-          {
-            "date": "2026-12-23",
-            "revenue": 79545.91248092489,
-            "buybacks": 47964.32963924736,
-            "burned": 811705.1569814199
-          },
-          {
-            "date": "2026-12-24",
-            "revenue": 81204.02514495456,
-            "buybacks": 49018.4787318502,
-            "burned": 779774.2881117287
-          },
-          {
-            "date": "2026-12-25",
-            "revenue": 25378.20452031052,
-            "buybacks": 15286.350581443945,
-            "burned": 256848.94663165594
-          },
-          {
-            "date": "2026-12-26",
-            "revenue": 23580.1257608654,
-            "buybacks": 14072.544227383183,
-            "burned": 231281.36426768417
-          },
-          {
-            "date": "2026-12-27",
-            "revenue": 5633.2540216016105,
-            "buybacks": 3411.9797019570133,
-            "burned": 59685.00254091501
-          }
-        ]
-      },
-      "fetchedAt": "2026-12-27T05:51:32.973Z",
-      "url": "https://stonkfun.xyz/api/v2/revenue/daily?limit=90"
-    },
-    "stablecoins": {
-      "value": [
-        {
-          "name": "Hyperliquid L1",
-          "usd": 5652438827.9595175
-        },
-        {
-          "name": "Solana",
-          "usd": 12365245678.423437
-        }
-      ],
-      "fetchedAt": "2026-12-27T05:51:33.238Z",
-      "url": "https://stablecoins.llama.fi/stablecoinchains"
-    },
-    "prices": {
-      "value": {
-        "STONK": {
-          "price": 0.06144951880775963,
-          "timestamp": 1798348986,
-          "confidence": 0.99,
-          "id": "solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
-        },
-        "USDT": {
-          "price": 0.99911,
-          "timestamp": 1798350678,
-          "confidence": 0.999,
-          "id": "coingecko:tether"
-        },
-        "SOL": {
-          "price": 59.946600000000004,
-          "timestamp": 1798350678,
-          "confidence": 0.999,
-          "id": "coingecko:solana"
-        },
-        "ASTER": {
-          "price": 0.39719618050000005,
-          "timestamp": 1798350678,
-          "confidence": 0.999,
-          "id": "bsc:0x000ae314e2a2172a039b26378814c252734f556a"
-        },
-        "PUMP": {
-          "price": 0.00310123744,
-          "timestamp": 1798350678,
-          "confidence": 0.999,
-          "id": "solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
-        },
-        "PURR": {
-          "price": 0.07454352314500917,
-          "timestamp": 1798348986,
-          "confidence": 0.99,
-          "id": "coingecko:purr-2"
-        }
-      },
-      "fetchedAt": "2026-12-27T05:51:33.443Z",
-      "url": "https://coins.llama.fi/prices/current/solana:6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx,coingecko:tether,coingecko:solana,bsc:0x000ae314e2a2172a039b26378814c252734f556a,solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn,coingecko:purr-2"
     },
     "aster": {
       "value": {
@@ -1295,16 +1295,16 @@
           },
           {
             "date": "2026-12-27",
-            "value": 607966753
+            "value": 607966555
           },
           {
             "date": "2026-12-27",
-            "value": 607841266
+            "value": 605436249
           }
         ],
-        "tvl": 607841266
+        "tvl": 605436249
       },
-      "fetchedAt": "2026-12-27T05:51:34.934Z",
+      "fetchedAt": "2026-12-27T13:25:56.025Z",
       "url": "https://api.llama.fi/protocol/aster"
     },
     "pump": {
@@ -1711,12 +1711,12 @@
           },
           {
             "date": "2026-12-27",
-            "value": 213810605
+            "value": 216815957
           }
         ],
-        "tvl": 213810605
+        "tvl": 216815957
       },
-      "fetchedAt": "2026-12-27T05:51:38.731Z",
+      "fetchedAt": "2026-12-27T13:26:06.068Z",
       "url": "https://api.llama.fi/protocol/pump"
     }
   }
