@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:44:23.085Z",
+  "generatedAt": "2026-12-28T19:07:25.623Z",
   "source": "FRED CSV official series",
   "series": {
     "IORB": [
@@ -6287,6 +6287,10 @@
       },
       {
         "date": "2026-12-24",
+        "value": 0.85
+      },
+      {
+        "date": "2026-12-28",
         "value": 0.85
       }
     ]
