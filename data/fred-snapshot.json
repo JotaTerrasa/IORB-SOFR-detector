@@ -1,12 +1,8 @@
 {
-  "generatedAt": "2026-12-31T23:39:14.398Z",
+  "generatedAt": "2027-01-01T07:00:30.965Z",
   "source": "FRED CSV official series",
   "series": {
     "IORB": [
-      {
-        "date": "2024-10-22",
-        "value": 4.9
-      },
       {
         "date": "2024-10-23",
         "value": 4.9
@@ -3206,6 +3202,10 @@
       {
         "date": "2026-12-31",
         "value": 4.15
+      },
+      {
+        "date": "2027-01-01",
+        "value": 4.15
       }
     ],
     "WTREGEN": [
@@ -4133,10 +4133,6 @@
       }
     ],
     "RRPONTSYD": [
-      {
-        "date": "2024-10-22",
-        "value": 237.76
-      },
       {
         "date": "2024-10-23",
         "value": 270.839
